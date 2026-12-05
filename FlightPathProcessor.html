@@ -1157,9 +1157,7 @@
             $('upload-filename').textContent = '';
             fi.value = '';
             $('kml-name').value = 'Flight Path';
-            $('prefer-vps').checked = true;
-            $('vps-threshold').value = '10';
-            $('vps-threshold-wrap').style.display = 'flex';
+            $('vps-threshold-wrap').style.display = $('prefer-vps').checked ? 'flex' : 'none';
             ['btn-csv', 'btn-kml', 'btn-dl-chart1', 'btn-dl-chart2', 'btn-pdf'].forEach(id => $(id).disabled = true);
             const kmlPillsReset = $('kml-mode-pills');
             kmlPillsReset.style.opacity = '0.35';
